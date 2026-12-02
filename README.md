@@ -13,42 +13,50 @@
 
 I build production backend systems and Generative AI applications that actually ship.
 
-With 1+ years of experience, I’ve designed 40+ REST APIs, improved backend performance by ~40%, and built real-time + AI-powered platforms used in production. I care deeply about clean architecture, performance, and turning AI capabilities into reliable systems.
+With 1+ years of experience, I’ve designed **40+ REST APIs**, improved backend performance by **~40%**, and built real-time + AI-powered platforms used in production. I focus on clean architecture, performance, and turning AI capabilities into reliable systems.
 
 ---
 
 ### Tech Stack
 
 **Languages**  
-`Python` `SQL` `JavaScript` `TypeScript`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
 **Backend**  
-`FastAPI` `Django` `Flask` `REST APIs` `SQLAlchemy` `Pydantic` `JWT` `AsyncIO` `Celery`
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
 **Generative AI & Agentic AI**  
-`LangChain` `Google Gemini` `RAG` `Multi-Agent Systems` `Prompt Engineering` `pgvector`
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat&logo=google&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF6F00?style=flat)
+![PostgreSQL](https://img.shields.io/badge/pgvector-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-**Databases & Caching**  
-`PostgreSQL` `Redis` `MySQL` `Vector Search`
-
-**Tools & Infrastructure**  
-`Docker` `AWS` `Azure` `WebRTC` `LiveKit` `Git` `Pytest` `Swagger`
+**Tools & Cloud**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ---
 
 ### Featured Projects
 
-**Agentic AI & RAG-Based Multi-Agent Orchestration Platform**  
-Designed a multi-agent system with intelligent task decomposition, DAG-based scheduling, autonomous agent coordination, and RAG using PostgreSQL + pgvector. Includes a React dashboard with 3D workflow visualization.  
-`FastAPI` `Gemini` `LangChain` `pgvector` `Redis` `Docker` `AWS`
+**Agentic AI & RAG Multi-Agent Orchestration Platform**  
+Multi-agent system with task decomposition, DAG-based scheduling, autonomous agent coordination, and RAG (PostgreSQL + pgvector). Includes React dashboard with 3D workflow visualization.  
+`FastAPI` · `Gemini` · `LangChain` · `pgvector` · `Redis` · `Docker` · `AWS`
 
 **Daily Glam — AI Beauty Recommendation Platform**  
 End-to-end AI recommendation system with image-based personalization, beauty kit generation, and multi-source price comparison.  
-`Django` `Google Gemini` `OpenCV` `Celery` `Redis`
+`Django` · `Google Gemini` · `OpenCV` · `Celery` · `Redis`
 
 **Real-time Interview Platform (Production)**  
-Backend for a live interview platform supporting 50+ daily sessions. Owned 40+ REST APIs and delivered ~40% performance improvement through PostgreSQL optimization, Redis caching, and async processing.  
-`FastAPI` `PostgreSQL` `Redis` `WebRTC` `LiveKit`
+Backend for a live interview platform supporting 50+ daily sessions. Owned 40+ REST APIs and delivered ~40% performance improvement.  
+`FastAPI` · `PostgreSQL` · `Redis` · `WebRTC` · `LiveKit`
 
 ---
 
@@ -57,14 +65,13 @@ Backend for a live interview platform supporting 50+ daily sessions. Owned 40+ R
 - Owned **40+ production REST APIs**
 - Delivered **~40% backend performance improvement**
 - Built systems handling **50+ daily real-time sessions**
-- Designed and shipped **Generative AI + Agentic AI** features in production
-- Strong focus on performance, reliability, and clean architecture
+- Shipped **Generative AI + Agentic AI** features in production
 
 ---
 
 ### Currently Exploring
 
-Advanced Multi-Agent Orchestration • Production-grade RAG Systems • Scalable Backend Architecture • AI System Reliability
+Advanced Multi-Agent Systems • Production RAG • Scalable Backend Architecture • AI Reliability
 
 ---
 
